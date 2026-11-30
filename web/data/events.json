@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-26T11:44:52.395630Z",
+  "generated_at_utc": "2026-11-30T02:21:25.673462Z",
   "source_url": "https://gcn.gsfc.nasa.gov/amon_icecube_gold_bronze_events.html",
   "earth_model": "WGS84",
   "icecube_ecef_km": [
@@ -55,15 +55,15 @@
         "message": "Unable to access the capabilities endpoint at:\n- https://simbad.cds.unistra.fr/simbad/sim-tap/capabilities: 404 Not Found\n- https://simbad.cds.unistra.fr/simbad/capabilities: 404 Not Found\n\nThis could mean:\n1. The service URL is incorrect\n2. The service is temporarily unavailable\n3. The service doesn't support this protocol\n4. If a 503 was encountered, retry after the suggested delay.\n"
       },
       "is_up_going": true,
-      "entry_lat": -40.513939,
-      "entry_lon": 154.912668,
+      "entry_lat": -40.513938,
+      "entry_lon": 154.912669,
       "entry_ecef_km": [
-        -4397.743168,
-        2058.867896,
-        -4121.536768
+        -4397.743284,
+        2058.867818,
+        -4121.536684
       ],
       "subsource_lat": 24.698378,
-      "subsource_lon": 154.912668
+      "subsource_lon": 154.912669
     },
     {
       "id": "143479_9218586",
@@ -100,14 +100,14 @@
       },
       "is_up_going": false,
       "entry_lat": -89.935353,
-      "entry_lon": -139.152614,
+      "entry_lon": -139.152613,
       "entry_ecef_km": [
         -5.462132,
         -4.722674,
         -6356.748241
       ],
       "subsource_lat": -15.08248,
-      "subsource_lon": -139.152614
+      "subsource_lon": -139.152613
     },
     {
       "id": "143317_9424183",
@@ -260,7 +260,7 @@
       "entry_lat": -72.281514,
       "entry_lon": -97.779787,
       "entry_ecef_km": [
-        -263.564093,
+        -263.564092,
         -1929.126071,
         -6053.320156
       ],
