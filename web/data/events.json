@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-14T18:16:31.756959Z",
+  "generated_at_utc": "2026-12-21T09:56:29.503376Z",
   "source_url": "https://gcn.gsfc.nasa.gov/amon_icecube_gold_bronze_events.html",
   "earth_model": "WGS84",
   "icecube_ecef_km": [
@@ -58,9 +58,9 @@
       "entry_lat": -40.513938,
       "entry_lon": 154.912669,
       "entry_ecef_km": [
-        -4397.743315,
+        -4397.743316,
         2058.867814,
-        -4121.536653
+        -4121.536652
       ],
       "subsource_lat": 24.698378,
       "subsource_lon": 154.912669
