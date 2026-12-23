@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-21T09:56:29.503376Z",
+  "generated_at_utc": "2026-12-23T09:25:03.365350Z",
   "source_url": "https://gcn.gsfc.nasa.gov/amon_icecube_gold_bronze_events.html",
   "earth_model": "WGS84",
   "icecube_ecef_km": [
@@ -7,7 +7,7 @@
     0.0,
     -6354.802314
   ],
-  "event_count": 198,
+  "event_count": 199,
   "excluded_events": [
     {
       "id": "141456_888784",
@@ -21,6 +21,50 @@
     }
   ],
   "events": [
+    {
+      "id": "143692_14408804",
+      "rev": 0,
+      "datetime_utc": "2026-12-23T06:45:32.260000Z",
+      "notice_type": "GOLD",
+      "ra_deg": 225.0233,
+      "dec_deg": -23.5336,
+      "err90_arcmin": 42.54,
+      "err50_arcmin": 16.57,
+      "energy": 33045.0,
+      "signalness": 0.43954,
+      "far_per_yr": 0.1472,
+      "comments": "IceCube Gold event.       The position error is statistical only, there is no systematic added.",
+      "detector": "IceCube",
+      "detector_lat": -90.0,
+      "detector_lon": 0.0,
+      "detector_ecef_km": [
+        0.0,
+        0.0,
+        -6354.802314
+      ],
+      "energy_basis": "Most-probable neutrino energy under the IceCube alert pipeline's E^-2.19 astrophysical-flux model",
+      "metrics_source": "NASA GCN AMON IceCube Gold/Bronze notice",
+      "source_ecef_unit": [
+        0.775201,
+        0.488133,
+        -0.400986
+      ],
+      "simbad_lookup": {
+        "status": "error",
+        "candidates": [],
+        "message": "Unable to access the capabilities endpoint at:\n- https://simbad.cds.unistra.fr/simbad/sim-tap/capabilities: 404 Not Found\n- https://simbad.cds.unistra.fr/simbad/capabilities: 404 Not Found\n\nThis could mean:\n1. The service URL is incorrect\n2. The service is temporarily unavailable\n3. The service doesn't support this protocol\n4. If a 503 was encountered, retry after the suggested delay.\n"
+      },
+      "is_up_going": false,
+      "entry_lat": -89.960147,
+      "entry_lon": 32.198072,
+      "entry_ecef_km": [
+        3.766819,
+        2.371915,
+        -6356.750766
+      ],
+      "subsource_lat": -23.639824,
+      "subsource_lon": 32.198072
+    },
     {
       "id": "143530_34667334",
       "rev": 1,
